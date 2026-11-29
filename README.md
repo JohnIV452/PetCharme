@@ -1,6 +1,6 @@
 # PetCharme 🐾
 
-Site institucional desenvolvido para apresentar os serviços e as informações da PetCharme, em Araras (SP). O projeto é uma página única, adaptada para celular, tablet e computador.
+Site institucional desenvolvido para apresentar os serviços e as informações da PetCharme, em Araras (SP). O projeto é uma página única, adaptada para celular, tablet e computador..
 
 ## Integrantes
 
